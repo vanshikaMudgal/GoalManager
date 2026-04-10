@@ -1,0 +1,20 @@
+:root {
+  --bg-sky: #d9f0ff;
+  --bg-ink: #eff8ff;
+  --text-main: #0f172a;
+  --font-main: 'Space Grotesk', 'Segoe UI', Tahoma, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: var(--font-main);
+  background:
+    radial-gradient(circle at 18% 16%, rgba(2, 132, 199, 0.2) 0, transparent 30%),
+    radial-gradient(circle at 82% 2%, rgba(16, 185, 129, 0.2) 0, transparent 28%),
+    linear-gradient(135deg, var(--bg-sky), var(--bg-ink));
+}
